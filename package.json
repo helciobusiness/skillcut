@@ -1,0 +1,41 @@
+{
+  "name": "skillcut",
+  "version": "1.0.0",
+  "description": "Open-source, skill-driven AI video studio for multi-engine 3D procedural animation and American-style talking-head video editing, backed by a local SQLite database.",
+  "license": "MIT",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/helciobusiness/skillcut.git"
+  },
+  "keywords": [
+    "ai-video-editing",
+    "agent-skills",
+    "threejs",
+    "babylonjs",
+    "react-three-fiber",
+    "ffmpeg",
+    "motion-graphics",
+    "talking-head",
+    "video-automation",
+    "sqlite"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "studio": "tsx src/cli.ts",
+    "db:init": "tsx src/cli.ts init",
+    "db:status": "tsx src/cli.ts status",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "sql.js": "^1.13.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/sql.js": "^1.4.9",
+    "playwright-core": "^1.66.0",
+    "three": "^0.187.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

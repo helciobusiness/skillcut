@@ -1,0 +1,34 @@
+# Dependencies & build
+node_modules/
+dist/
+
+# Local database & backups (keep schema/migrations in git, not local data)
+data/*.db
+data/*.db-journal
+data/*.db-wal
+data/backups/
+
+# Large media, downloads, third-party reference frames, voice samples & rendered outputs
+workspace/renders/
+workspace/temp/
+workspace/frames/
+workspace/inbox/*
+!workspace/inbox/.gitkeep
+workspace/voices/*
+!workspace/voices/.gitkeep
+workspace/styles/*/frames/
+workspace/styles/*/refs/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.vtt
+*.srt
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.env
+.env.local
